@@ -19,7 +19,7 @@ require (
 	github.com/grokify/prism-roadmap v0.26.0
 	github.com/invopop/jsonschema v0.14.0
 	github.com/lib/pq v1.12.3
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.1
 	github.com/plexusone/dashforge v0.7.0
 	github.com/plexusone/devfolio v0.5.0
 	github.com/plexusone/omnidevx-core v0.4.1
